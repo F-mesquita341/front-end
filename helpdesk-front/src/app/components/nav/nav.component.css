@@ -1,0 +1,100 @@
+.container {
+height: 100vh;
+display: flex;
+flex-direction: column;
+}
+
+/* Estilo do Menu Lateral */
+.sidenav {
+width: 16rem;
+background: linear-gradient(180deg, #2c3e50 0%, #000000 100%);
+color: white;
+border-right: none;
+}
+
+.header-sidenav {
+text-align: center;
+padding: 2rem 0;
+background-color: rgba(0,0,0,0.2);
+}
+
+.header-sidenav h2 {
+margin-top: 10px;
+font-weight: 300;
+letter-spacing: 1px;
+}
+
+.header-sidenav p {
+font-size: 0.8rem;
+opacity: 0.7;
+}
+
+.img-avatar {
+width: 80px;
+height: 80px;
+border-radius: 50%;
+margin: auto;
+background: #fff;
+display: flex;
+align-items: center;
+justify-content: center;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.avatar-icon {
+font-size: 40px;
+height: 40px;
+width: 40px;
+color: #2c3e50;
+}
+
+/* Lista de Navegação */
+.nav-list a {
+color: #ecf0f1;
+font-weight: 400;
+transition: 0.3s;
+border-left: 5px solid transparent;
+}
+
+.nav-list mat-icon {
+margin-right: 1rem;
+opacity: 0.8;
+}
+
+.nav-list a:hover {
+background-color: rgba(255,255,255,0.1);
+}
+
+/* Link Ativo */
+.active-link {
+background-color: rgba(255,255,255,0.05);
+border-left: 5px solid #3498db !important;
+color: #3498db !important;
+}
+
+.active-link mat-icon {
+color: #3498db !important;
+opacity: 1;
+}
+
+.logout-item:hover {
+color: #e74c3c !important;
+}
+
+/* Toolbar Superior */
+.main-toolbar {
+background-color: #fff;
+color: #2c3e50;
+box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+z-index: 10;
+}
+
+.spacer {
+flex: 1 1 auto;
+}
+
+.content {
+padding: 20px;
+background-color: #f5f6fa; /* Fundo cinza claro para o conteúdo */
+min-height: calc(100vh - 64px);
+}
